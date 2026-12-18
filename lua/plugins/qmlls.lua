@@ -6,6 +6,7 @@ return {
         qmlls = {
           cmd = { "qmlls.exe" },
           filetypes = { "qml" },
+          root_markers = { ".qmlls.ini", ".git" },
         },
       },
     },
